@@ -1,10 +1,4 @@
 -----
-
-## 📄 SUSU Project Wiki Structure
-
-### **1. Home** (`Home.md` - The Landing Page)
-
-```markdown
 # Welcome to the SUSU Wiki!
 
 The SUSU Digital Susu Management System is a comprehensive solution designed to modernize and streamline the operations of traditional Rotating Savings and Credit Associations (ROSCAs).
@@ -24,14 +18,11 @@ This wiki serves as the central hub for all technical documentation, setup guide
 
 ## Quick Links
 
-* [Core Features Overview]
+* [Setup and Installation]
 * [API Endpoints (Internal)]
 * [Troubleshooting and FAQ]
-```
+---
 
-### **2. Setup and Installation** (`Setup-and-Installation.md`)
-
-````markdown
 # 🛠️ Setup and Installation Guide
 
 This guide details the steps required to set up the SUSU system in a local development environment.
@@ -75,11 +66,7 @@ composer install
 
 <!-- end list -->
 
-````
 
-### **3. Administrator Guide** (`Administrator-Guide.md`)
-
-```markdown
 # 🧑‍💻 Administrator (Collector) Guide
 
 This section covers the operational aspects for the group administrators.
@@ -96,11 +83,8 @@ This section covers the operational aspects for the group administrators.
 ## Key Modules
 * **Member Management:** How to add/remove members and modify their profiles.
 * **Contribution Control:** Detailed steps for updating the ledger and managing withdrawals.
-````
 
-### **4. Architecture and Database** (`Architecture-and-Database.md`)
 
-```markdown
 # 🏛️ Architecture and Database
 
 ## Architecture Overview
@@ -123,11 +107,7 @@ The core of the system revolves around three main tables:
 **Relationships:**
 * **One-to-Many:** One `user` (Collector) can manage multiple `groups`.
 * **One-to-Many:** One `user` (Member) can have many `contributions`.
-```
 
-### **5. Contribution Guidelines** (`Contribution-Guidelines.md`)
-
-```markdown
 # 🤝 Contribution Guidelines
 
 We welcome contributions from the community! This project follows the MIT license, making it easy to fork and extend.
@@ -148,6 +128,3 @@ We welcome contributions from the community! This project follows the MIT licens
 * **Testing:** We encourage writing unit tests where applicable.
 
 ---
-
-I recommend you use the default sidebar configuration provided by your Git host (GitHub/GitLab/etc.), which automatically lists all the pages, making navigation easy.
-```

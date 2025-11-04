@@ -1,6 +1,4 @@
 -----
-# Welcome to the Digital SUSU!
-
 The Digital Susu Management System is a comprehensive solution designed to modernize and streamline the operations of traditional Rotating Savings and Credit Associations (ROSCAs).
 
 This wiki serves as the central hub for all technical documentation, setup guides, and operational details for developers, administrators (collectors), and future contributors.
